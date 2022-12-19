@@ -1,0 +1,14 @@
+# dependencies
+/node_modules
+
+# production
+/dist
+/deploy
+
+# misc
+.DS_Store
+yarn.lock
+npm-debug.log*
+
+#environment
+config.bat
